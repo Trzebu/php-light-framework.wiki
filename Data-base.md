@@ -21,8 +21,28 @@ class User extends DataBase {
 }
 ```
 As you can see in protected variable **$_table** you must set name of table which you want to use in your class.
+The rest is the same as when using as instance.
 
 ## Using as instance.
+### Setting sql table
+```php
+<?php
+namespace App;
+use Libs\DataBase\DataBase;
+
+$db = DB::instance()->table('your_table');
+
+```
+As you can see you must set your table in method **table()**.
+### Where
+```php
+<?php
+namespace App;
+use Libs\DataBase\DataBase;
+
+$db = DB::instance()->table('your_table')->where("id", "=", 1);
+
+```
 
 
 # Code details
