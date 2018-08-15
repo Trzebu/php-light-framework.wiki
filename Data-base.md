@@ -1,3 +1,12 @@
-Here is a database using details.
+PHP Database Class in this framework.
 
-# gsdfgsdfg
+# Links
+
+* [How to use?](#how-to-use)
+* [Code details](#code-details)
+
+# How to use?
+
+
+
+# Code details
